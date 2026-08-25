@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Sensitive data and session files
+config.py
+session.session
+anon.session
+
+# Output files
+news.txt
+results.txt
+
+# IDE-specific files
+.idea/
+
+main_test.py
